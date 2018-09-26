@@ -1,9 +1,5 @@
 Welcome to the SWIFTPowershell wiki!
 
-SWIFTPowershell makes SolarWinds Powershell features easy. Not only is it easy it is advanced.
-
-Examples
-
 ## Get a List of Nodes
 `
 Get-SWNode
