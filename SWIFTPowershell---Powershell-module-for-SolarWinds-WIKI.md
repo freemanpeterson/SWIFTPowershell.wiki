@@ -29,11 +29,6 @@ Add-SWNodeWin -ComputerName Computer.example.com
 Add-SWGroup -Group mygroup
 `
 
-## Add Group
-`
-Add-SWGroup -Group mygroup
-`
-
 ## Add a subgroup
 `
 Add-SWGroup -Parent mygroup -Group mygroup2
