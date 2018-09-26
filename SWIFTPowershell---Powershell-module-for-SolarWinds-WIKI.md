@@ -41,12 +41,12 @@ Add-SWGroup -Parent mygroup -Group mygroup2
 
 ##Add a SubGroup with filter with app custom property equal to SolarWinds
 
-`
+```
 $App=SolarWinds
 $GroupMembers = @(
  @{ Name = "My Lookup"; Definition = "filter:/Orion.Nodes[CustomProperties.App='$App']" } 
 ) 
 Add-SWGroup -Parent mygroup -Group mygroup2 -GroupMembers=$GroupMembers
-`
+````
 
 
