@@ -24,8 +24,10 @@ Get-SWApp
 Add-SWNodeWin -ComputerName Computer.example.com
 `
 
-
-
+## Add Group
+`
+Add-Group
+`
 
 
 
