@@ -41,6 +41,7 @@ Add-SWGroup -Parent mygroup -Group mygroup2
 
 ##Add a SubGroup with filter with app custom property equal to SolarWinds
 `
+$App=SolarWinds
 `
 
 
