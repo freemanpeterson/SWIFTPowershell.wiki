@@ -30,7 +30,7 @@ Remove-SWNode -ComputerName Computer.example.com
 Add-SWGroup -Group mygroup
 `
 
-## Add a subgroup
+## Add a Subgroup
 `
 Add-SWGroup -Parent mygroup -Group mygroup2
 `
