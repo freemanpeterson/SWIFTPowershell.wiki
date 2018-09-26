@@ -19,7 +19,7 @@ Get-SWGroup
 Get-SWApp
 `
 
-## Add a Computer and test to see if it is working.
+## Add a Computer and test
 `
 Add-SWNodeWin -ComputerName Computer.example.com
 `
