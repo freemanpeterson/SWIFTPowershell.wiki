@@ -24,6 +24,11 @@ Get-SWApp
 Add-SWNodeWin -ComputerName Computer.example.com
 `
 
+## Remove a Computer
+`
+Remove-SWNode -ComputerName Computer.example.com
+`
+
 ## Add Group
 `
 Add-SWGroup -Group mygroup
