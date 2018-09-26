@@ -35,7 +35,7 @@ Add-SWGroup -Group mygroup
 Add-SWGroup -Parent mygroup -Group mygroup2
 `
 
-## Add a SubGroup with app nodes that have custom property App equal to SolarWinds
+## Add a SubGroup with nodes that have custom property App equal to SolarWinds
 ```
 $App="SolarWinds"
 $GroupMembers = @(
