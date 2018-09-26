@@ -1,5 +1,3 @@
-Welcome to the SWIFTPowershell wiki!
-
 ## Get a List of Nodes
 `
 Get-SWNode
