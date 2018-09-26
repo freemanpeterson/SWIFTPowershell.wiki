@@ -48,4 +48,9 @@ $GroupMembers = @(
 Add-SWGroup -Parent mygroup -Group mygroup2 -GroupMembers=$GroupMembers
 ```
 
+## Remove a Group
+`
+Remove-SWGroup -Group mygroup
+`
+
 
