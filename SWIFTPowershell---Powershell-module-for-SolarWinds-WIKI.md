@@ -4,7 +4,7 @@ SWIFTPowershell makes SolarWinds Powershell features easy. Not only is it easy i
 
 Examples:
 
-`
+
 ## Get a List of Nodes
 Get-SWNode
 
@@ -31,7 +31,7 @@ $GroupMembers = @(
 Add-SWGroup -Parent mygroup -Group mygroup2 -GroupMembers=$GroupMembers
 
 This are just a few functions. It can do so much more.
-`
+
 
 
 
