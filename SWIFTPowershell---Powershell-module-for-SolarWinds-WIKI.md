@@ -41,6 +41,6 @@ $GroupMembers = @(
  @{ Name = "My Lookup"; Definition = "filter:/Orion.Nodes[CustomProperties.App='$App']" } 
 ) 
 Add-SWGroup -Parent mygroup -Group mygroup2 -GroupMembers=$GroupMembers
-````
+```
 
 
