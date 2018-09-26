@@ -23,16 +23,19 @@ Get-SWApp
 `
 Add-SWNodeWin -ComputerName Computer.example.com
 `
+
 ##Add a group 
 `
 Add-SWGroup -Group mygroup
 `
+
 ##Add a Subgroup
 `
 Add-SWGroup -Parent mygroup -Group mygroup2
 `
 
 ##Add a SubGroup with filter with app custom property equal to SolarWinds
+
 `
 App="SolarWinds"
 $GroupMembers = @(
